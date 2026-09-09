@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi there, I'm Prabal 👋
 
-<!--
-**prabalpratapsinghsisodiya01-art/prabalpratapsinghsisodiya01-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ai Full-Stack Engineer in progress | B.Tech CSE Student | Exploring AI/ML
 
-Here are some ideas to get you started:
+📍 Jaipur, Rajasthan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+Hi, I'm Prabal. I'm currently learning Ai full-stack Enginnering, with 
+plans to specialize in AI/ML starting my 3rd year. I like building 
+practical projects — from security tools to portfolio sites — to 
+sharpen my skills along the way.
+
+I enjoy experimenting, breaking things, and figuring out how they work.
+
+### 🔨 Projects
+
+- [password-analyzer](https://github.com/prabalpratapsinghsisodiya01-art/password-analyzer) — analyzes password strength
+- [My-portfolio](https://github.com/prabalpratapsinghsisodiya01-art/My-portfolio) — my personal portfolio site
+- [Byte-Warden](https://github.com/prabalpratapsinghsisodiya01-art/Byte-Warden) — (Cyber tools project)
+
+### 🛠️ Currently learning
+Full-stack development (HTML/CSS/JS → backend) → AI/ML fundamentals next
+
+### 📫 Reach me
+prabalpratapsinghsisodiya01@gmail.com 
