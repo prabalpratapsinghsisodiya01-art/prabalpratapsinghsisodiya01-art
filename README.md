@@ -7,7 +7,7 @@ Ai Full-Stack Engineer in progress | B.Tech CSE Student | Exploring AI/ML
 ---
 
 Hi, I'm Prabal. I'm currently learning Ai full-stack Enginnering, with 
-plans to specialize in AI/ML starting. I like building 
+plans to specialize in AI/ML. I like building 
 practical projects — from security tools to portfolio sites — to 
 sharpen my skills along the way.
 
