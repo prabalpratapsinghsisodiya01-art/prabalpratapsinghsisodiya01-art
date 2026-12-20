@@ -1,20 +1,18 @@
-# Hey, I'm Prabal Pratap Singh 👋
+### Hi there, I'm Prabal 👋
 
-**AI/ML & Full-Stack Developer | B.Tech CSE Student (2025–2029)**
+Ai Full-Stack Engineer in progress | B.Tech CSE Student | Exploring AI/ML
 
-Building intelligent applications and solving real-world problems through technology.
-
-[GitHub](https://github.com/prabalpratapsinghsisodiya01-art) • [LinkedIn](https://linkedin.com/in/prabal-pratap-singh-sisodiya-88b62b374/) • [Portfolio](https://prabalpratapsinghsisodiya01-art.github.io/My-portfolio/)
+📍 Jaipur, Rajasthan
 
 ---
 
-### 🚀 About Me
+Hi, I'm Prabal. I'm currently learning Ai full-stack Enginnering, with 
+plans to specialize in AI/ML starting my 3rd year. I like building 
+practical projects — from security tools to portfolio sites — to 
+sharpen my skills along the way.
 
-- 🎓 B.Tech CSE student at Poornima University, Jaipur.
-- 🤖 Interested in AI, Machine Learning and Generative AI.
-- 💻 Building Full-Stack applications.
-- 🧠 Practicing DSA with Java.
-- ⚡ Passionate about building innovative products.
+I enjoy experimenting, breaking things, and figuring out how they work.
+
 
 ### 🛠️ Tech Stack
 
